@@ -5,6 +5,7 @@ class_name GridMovement_C
 @export var effects_enabled := true
 @export var can_jump := true
 @export var object: Node2D
+@export var effects_handler: EffectsHandler
 
 # logic variables
 
@@ -110,8 +111,11 @@ func _path_logic(path_pos: Vector2i, dir: Vector2i, is_grounded: bool, pre_dist:
 					Global.game_objects.break_potion(path_pos, potion_type)
 			GameObjects.Type.IS_EFFECT:
 				if effects_enabled and is_grounded:
-					var potion_type: Potion.Type = tile_data.get_custom_data("potion_type")
-					Potion.data[potion_type]["effect"].call(object)
+					if effects_handler:
+						var potion_type: Potion.Type = tile_data.get_custom_data("potion_type")
+						effects_handler.handle_effect(potion_type)
+					else:
+						printerr(effects_handler)
 			GameObjects.Type.IS_OBSTACLE:
 				if is_grounded:
 					return false

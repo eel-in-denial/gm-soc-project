@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dydlhfcaewrif"]
+
+[ext_resource type="Texture2D" uid="uid://bovcs0wymdy7i" path="res://game_assets/potion_icons.png" id="1_cjmad"]
+
+[node name="PotionIconSprite" type="Sprite2D" unique_id=614915647]
+texture = ExtResource("1_cjmad")
+hframes = 3

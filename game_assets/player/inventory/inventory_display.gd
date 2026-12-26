@@ -18,11 +18,12 @@ extends Node2D
 	#global_position = Vector2(HEIGHT/2, size.size.y - HEIGHT/2)/CAMERA_SCALE + Vector2(8, -8)
 
 
-func setup(inventory: Inventory) -> void:
+func _ready() -> void:
 	Global.potion_added.connect(on_potion_added)
 	Global.potion_removed.connect(on_potion_removed)
 
 func on_potion_added(type: Potion.Type) -> void:
+	print("skjdbfksjdbf")
 	for slot in slots:
 		if slot.is_empty():
 			slot.store_potion(type)

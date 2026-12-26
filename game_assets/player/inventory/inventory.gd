@@ -17,6 +17,7 @@ func add_potion(potion: Potion.Type):
 	if slots_stack.size() < 3:
 		slots_stack.insert(0, potion)
 		Global.potion_added.emit(potion)
+		print(potion)
 		return true
 	else:
 		return false
