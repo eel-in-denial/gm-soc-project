@@ -9,15 +9,18 @@ static var data = {
 	},
 	
 	Type.SPEED_UP: {
-		"effect": _speed_up
+		"effect": _speed_up,
+		"icon_frame": 1
 	},
 	
 	Type.PURPLE: {
-		"effect": _reset
+		"effect": _reset,
+		"icon_frame": 0
 	},
 	
 	Type.STRENGTH: {
-		"effect": _strength
+		"effect": _strength,
+		"icon_frame": 2
 	},
 }
 # Called when the node enters the scene tree for the first time.

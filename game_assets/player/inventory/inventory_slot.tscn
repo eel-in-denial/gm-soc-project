@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://dnoiaj8jismnk" path="res://game_assets/player/inventory/inven box.png" id="1_303a1"]
 [ext_resource type="Script" uid="uid://e7hk358eyoof" path="res://game_assets/player/inventory/inventory_slot.gd" id="2_rx1mh"]
-[ext_resource type="Texture2D" uid="uid://c1axnp01iidu6" path="res://level_parts/tilemaps/game_objects.png" id="3_rlmsq"]
+[ext_resource type="Texture2D" uid="uid://b0pfm4l0pmr14" path="res://level_parts/tilemaps/objects.png" id="3_v3noc"]
 
 [node name="InventorySlot" type="Sprite2D" unique_id=1500844331 node_paths=PackedStringArray("potion_sprite")]
 texture = ExtResource("1_303a1")
@@ -11,6 +11,7 @@ potion_sprite = NodePath("Sprite2D")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=619755373]
 visible = false
-texture = ExtResource("3_rlmsq")
-region_enabled = true
-region_rect = Rect2(32, 64, 32, 32)
+texture = ExtResource("3_v3noc")
+hframes = 4
+vframes = 5
+frame = 7
